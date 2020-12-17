@@ -1,0 +1,1 @@
+[What is Code Review](https://medium.com/@ahmetaslan_78691/code-review-kod-g%C3%B6zden-ge%C3%A7irme-nedir-a54b95873dfb)
