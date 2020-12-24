@@ -1,0 +1,1 @@
+[https://e-bergi.com/y/buyuk-projelerde-django/](https://e-bergi.com/y/buyuk-projelerde-django/)
